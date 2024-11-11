@@ -1,7 +1,7 @@
 **See on meie veebilehe vikipeedia.**
 
 **Mida veebileht tutvustab või mis on selle lehe eesmärk?**
-Veebilehe eesmärgiks on pakkuda Ihaste Seltsile platvorm veebilehe kujul, kus on võimalik leida üldist infot, näha ja saada infot tulevaste sündmuste ning ürituste kohta ja blogi, kus on erinevad teated, kuulutsed ja muud postitused.
+Veebilehe eesmärgiks on pakkuda Ihaste seltsile platvorm veebilehe kujul. Veebilehel on võimalik leida üldist infot ja uut teavet tulevaste sündmuste kohta. Lisaks on meie veebilehel blogi, kus kajastame erinevaid teateid, kuulutusi ja muud põnevat.
 
 **Kes on tiimiliikmed?**
 Hendrik Jaks, Kevin Korrol & Mark Oskar Reino

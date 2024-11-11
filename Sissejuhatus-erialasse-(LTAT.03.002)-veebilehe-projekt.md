@@ -7,7 +7,7 @@ Veebilehe eesmärgiks on pakkuda Ihaste Seltsile platvorm veebilehe kujul, kus o
 Hendrik Jaks, Kevin Korrol & Mark Oskar Reino
 
 **Milline on tiimisisene tööjaotus?**
-Töö on tiimi liikmete vahel ära jaotatud. Mõne aspektiga tegelevad kõik 3 liiget, aga kõik said ka oma enda ülesanded.
-Hendrik - Avalehe ülesehitus, koosolekud, Githubi repo
-Kevin - Infovahetus, ühine CSS, ürituste leht
+Töö on tiimi liikmete vahel ära jaotatud. Mõne aspektiga tegelevad kõik 3 liiget, aga kõik said ka oma enda ülesanded.<br>
+Hendrik - Avalehe ülesehitus, koosolekud, Githubi repo<br>
+Kevin - Infovahetus, ühine CSS, ürituste leht<br>
 Mark - Tähtajad, blogi leht, lehe wiki

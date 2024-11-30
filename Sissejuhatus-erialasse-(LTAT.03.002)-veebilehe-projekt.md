@@ -28,4 +28,5 @@ Töö on tiimi liikmete vahel ära jaotatud. Mõne aspektiga tegelevad kõik 3 l
 
 
 ### Tekkinud probleemid
+...
 

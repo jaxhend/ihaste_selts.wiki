@@ -30,3 +30,13 @@ Töö on tiimi liikmete vahel ära jaotatud. Mõne aspektiga tegelevad kõik 3 l
 ### Tekkinud probleemid
 ...
 
+
+
+Teeme veebilehe Ihaste Seltsile, sest neil puudub enda veebileht ning praegu kasutavad nad ainult Facebooki lehte.
+Veebilehe eesmärk on pakkuda etemat lahendust Facebookist, selle jaoks, et selts saaks oma üritusi ja blogi hallata.
+Veebileht sisaldab avalehte, blogi ja ürituste valikuid. Ülesehitus võiks olla sarnane Facebooki lehele, et inimesed oskaksid uut keskkonda kasutada ning üleminek oleks sujuvam.
+Avaleht tutvustab Ihaste Seltsi.
+Blogi lehel kuvame Facebooki postitusi.
+Ürituste lehel toome välja eelnevad ja tulevased üritused
+
+

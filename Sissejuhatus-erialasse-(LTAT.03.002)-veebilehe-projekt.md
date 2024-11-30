@@ -1,13 +1,19 @@
-# Ihaste seltsi veebilehe projekti vikipeedia
+# Ihaste seltsi veebilehe vikipeedia
 
-### Mida veebileht tutvustab või mis on selle lehe eesmärk?
-Veebilehe eesmärgiks on pakkuda Ihaste seltsile platvorm veebilehe kujul. Veebilehel on võimalik leida üldist infot ja uut teavet tulevaste sündmuste kohta. Lisaks on meie veebilehel blogi, kus kajastame erinevaid teateid, kuulutusi ja muud põnevat.
+### Veebilehe tutvustus
+Veebilehel on võimalik leida üldist infot ja uut teavet tulevaste sündmuste kohta. Lisaks on meie veebilehel blogi, kus kajastame erinevaid teateid, kuulutusi ja muud põnevat.
 
-### Kes on tiimiliikmed?
+### Eesmärk
+Veebilehe eesmärgiks on pakkuda Ihaste seltsile platvorm veebilehe kujul.
+
+### Tiimiliikmed
 Hendrik Jaks, Kevin Korrol & Mark Oskar Reino
 
-### Milline on tiimisisene tööjaotus?
+### Disain
+...
+
+### Tööjaotus
 Töö on tiimi liikmete vahel ära jaotatud. Mõne aspektiga tegelevad kõik 3 liiget, aga kõik said ka oma enda ülesanded.<br>
-Hendrik - Avalehe ülesehitus, koosolekud, Githubi repo<br>
-Kevin - Infovahetus, ühine CSS, ürituste leht<br>
-Mark - Tähtajad, blogi leht, lehe wiki
+* Hendrik - Avalehe ülesehitus, koosolekud, Githubi repo
+* Kevin - Infovahetus, ühine CSS, ürituste leht
+* Mark - Tähtajad, blogi leht, lehe wiki

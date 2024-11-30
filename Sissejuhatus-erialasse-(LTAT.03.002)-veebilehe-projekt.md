@@ -1,4 +1,4 @@
-# See on meie veebilehe vikipeedia.
+# Ihaste seltsi veebilehe projekti vikipeedia
 
 ### Mida veebileht tutvustab või mis on selle lehe eesmärk?
 Veebilehe eesmärgiks on pakkuda Ihaste seltsile platvorm veebilehe kujul. Veebilehel on võimalik leida üldist infot ja uut teavet tulevaste sündmuste kohta. Lisaks on meie veebilehel blogi, kus kajastame erinevaid teateid, kuulutusi ja muud põnevat.

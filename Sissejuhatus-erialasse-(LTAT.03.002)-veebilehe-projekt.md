@@ -21,10 +21,10 @@ Kasutasime Javascripti, et ...
 
 
 ### Tööjaotus
-Töö on tiimi liikmete vahel ära jaotatud. Mõne aspektiga tegelevad kõik 3 liiget, aga kõik said ka oma enda ülesanded.<br>
-* Hendrik - Avalehe ülesehitus, koosolekud, Githubi repo
-* Kevin - Infovahetus, ühine CSS, ürituste leht
-* Mark - Tähtajad, blogi leht, lehe wiki
+Lõplik tööjaotus kujunes selliseks:
+* Hendrik - Kujundamine Figmas, ühise _template_ loomine, avaleht, Github haldamine
+* Kevin - Ürituste vaheleht, ühise stiili idee
+* Mark - Blogi vaheleht
 
 
 ### Tekkinud probleemid

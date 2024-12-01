@@ -11,7 +11,7 @@ Hendrik Jaks, Kevin Korrol & Mark Oskar Reino
 
 ### Tööjaotus
 Lõplik tööjaotus kujunes järgnevaks:
-* Hendrik - Kujundamine Figmas, ühise _template_ loomine (menüüriba, banner), avalehe sisu, Github haldamine, Wiki
+* Hendrik - Kujundamine Figmas, ühise _template_ loomine (menüüriba, banner), avalehe sisu, Wiki
 * Kevin - Ürituste vaheleht, footer, ühise stiili idee
 * Mark - Blogi vaheleht, Wiki
 

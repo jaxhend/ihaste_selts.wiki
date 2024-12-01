@@ -1,42 +1,19 @@
 # Ihaste seltsi veebilehe vikipeedia
 
-### Veebilehe tutvustus
-Veebilehel on võimalik leida üldist infot ja uut teavet tulevaste sündmuste kohta. Lisaks on meie veebilehel blogi, kus kajastame erinevaid teateid, kuulutusi ja muud põnevat.
-
+### Tutvustus
+Veebilehe avaleht tutvustab Ihaste seltsi ja Ihaste linnaosa, pakkudes külastajatele olulist infot kogukonna kohta. Blogi vahelehel on võimalik tutvuda Facebooki postitustega, mis hoiavad külastajaid kursis uudiste ja arengutega. Ürituste vahelehel on kajastatud nii tulevased sündmused kui ka ülevaated juba toimunud üritustest.
 
 ### Eesmärk
-Veebilehe eesmärgiks on pakkuda Ihaste seltsile platvorm veebilehe kujul.
-
+Veebilehe eesmärgiks on pakkuda Ihaste seltsile professionaalne ja kasutajasõbralik platvorm. Disaini loomisel võtsime inspiratsiooni Facebookist, et tagada veebilehe lihtsus ja mugav kasutamine. Hetkel puudub Ihaste seltsil oma veebileht, mistõttu usume, et see oleks seltsi tegemistele oluline täiendus. Kuigi Ihaste selts hoiab kogukonda kursis peamiselt Facebooki kaudu, ei ole see alati parim lahendus: veebileht parandab oluliselt seltsi nähtavust otsingumootorites ja aitab jõuda laiema publikuni. Samuti tagab see ligipääsu ka neile, kellel puudub Facebooki konto.
 
 ### Tiimiliikmed
 Hendrik Jaks, Kevin Korrol & Mark Oskar Reino
 
-
-### Disain
-Nagu Facebook ...
-
-
-### Javascript
-Kasutasime Javascripti, et ...
-
-
 ### Tööjaotus
-Lõplik tööjaotus kujunes selliseks:
-* Hendrik - Kujundamine Figmas, ühise _template_ loomine, avaleht, Github haldamine
+Lõplik tööjaotus kujunes järgnevaks:
+* Hendrik - Kujundamine Figmas, ühise _template_ loomine, avalehe sisu, Github haldamine, Wiki
 * Kevin - Ürituste vaheleht, ühise stiili idee
-* Mark - Blogi vaheleht
+* Mark - Blogi vaheleht, Wiki
 
-
-### Tekkinud probleemid
-...
-
-
-
-Teeme veebilehe Ihaste Seltsile, sest neil puudub enda veebileht ning praegu kasutavad nad ainult Facebooki lehte.
-Veebilehe eesmärk on pakkuda etemat lahendust Facebookist, selle jaoks, et selts saaks oma üritusi ja blogi hallata.
-Veebileht sisaldab avalehte, blogi ja ürituste valikuid. Ülesehitus võiks olla sarnane Facebooki lehele, et inimesed oskaksid uut keskkonda kasutada ning üleminek oleks sujuvam.
-Avaleht tutvustab Ihaste Seltsi.
-Blogi lehel kuvame Facebooki postitusi.
-Ürituste lehel toome välja eelnevad ja tulevased üritused
 
 

@@ -12,8 +12,8 @@ Hendrik Jaks, Kevin Korrol & Mark Oskar Reino
 ### Tööjaotus
 Lõplik tööjaotus kujunes järgnevaks:
 * Hendrik - Kujundamine Figmas, ühise _template_ loomine (menüüriba, banner), avalehe sisu, Wiki
-* Kevin - Ürituste vaheleht, footer, ühise stiili idee
-* Mark - Blogi vaheleht, Wiki
+* Kevin - Ürituste vaheleht ja blogi vaheleht, footer, ühise stiili idee
+* Mark - Wiki
 
 ### Algne Figma kavand:
 ![image](https://github.com/user-attachments/assets/dc4e26fd-927b-4f6a-9645-fc2ef95faba9)
